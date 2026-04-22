@@ -62,9 +62,3 @@ The API will be available at `http://127.0.0.1:8000`.
   ]
 }
 ```
-
-## Notes
-
-- To use a different schema document, set `SCHEMA_DOCUMENT_PATH`.
-- To use a different SQLite file, set `DATABASE_PATH`.
-- The default validator uses JSON Schema Draft 2020-12 with format checking.
